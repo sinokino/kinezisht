@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSK 1 lessons</title>
+<link rel="stylesheet" href="shared/style.css">
+</head>
+<body>
+<div class="page">
+<header>
+  <h1>HSK 1</h1>
+  <p class="soft">15 lessons with audio, pinyin, character breakdowns and stroke order</p>
+</header>
+<main><ul class="list"></ul></main>
+</div>
+<script src="shared/lessons.js"></script>
+<script>
+document.querySelector(".list").innerHTML = lessons.map(([num, title, pinyin, english]) =>
+  `<li><a href="lesson${num}/index.html"><span class="num">${num}</span><span class="text"><span class="zh" lang="zh-CN">${title}</span><br>${pinyin}<br><span class="soft">${english}</span></span></a></li>`).join("");
+</script>
+</body>
+</html>
